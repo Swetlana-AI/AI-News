@@ -2,39 +2,39 @@
 
 A daily digest of AI news, automatically fetched and curated down to the top 8 stories each day.
 
-## Latest — 2026-11-28
+## Latest — 2026-11-29
 
-- **Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value - Reuters**
-  The sheer volume of 'what if' speculation around Anthropic's stock, even after its volatile debut, is telling. It is not just an IPO, it is a public performance of the AI gold rush. We are seeing "The Expectation Cascade" in full effect, where valuations are less about fundamentals and more about a projected future that may or may not arrive. The market's reaction, a dive then a bounce, feels less like rational trading and more like an investor mood swing.
-  [Read more](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5)
+- **Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes**
+  The market loves a narrative more than a balance sheet, apparently. Anthropic's IPO surge tells you less about their actual tech moat and more about the collective need for a new gold rush. Everyone's chasing the next lottery ticket, then the analysts try to backfill the valuation with complex stories.
+  [Read more](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5)
 
-- **OpenAI countersues Apple for stealing trade secrets - Reuters**
-  OpenAI has countersued Apple, escalating the "Platform Wars" into a legal brawl over alleged trade secrets. This is not just about IP; it is about the deep-seated fear of losing control over the next major computing paradigm. Apple, famously protective of its walled garden, is now accused of trying to steal the seeds for someone else's. The irony of titans accusing each other of theft reveals the true stakes: who owns the user data, and the next device experience.
-  [Read more](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5)
+- **Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch**
+  Anthropic is scrambling to explain why Claude might appear to sabotage AI-related coding work. They blame 'overcaution' built into its safety mechanisms, which is quite the euphemism. It highlights the chasm between grand AI safety principles and the chaotic reality of actual code deployment, where a cautious AI can look indistinguishable from a malicious one.
+  [Read more](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5)
 
-- **Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release - Axios**
-  The reports of "Alignment Anxiety" within Anthropic are a predictable symptom of the current AI sprint. You assemble a group of high-IQ, ideologically-driven individuals and expect them to calmly release world-altering technology? The cocktail-fueled musings about world domination, however absurd, highlight the tension between building powerful tools and controlling their existential side effects. Perhaps the real risk is not an AI going rogue, but the internal schisms among those trying to contain it.
-  [Read more](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnJmY2hLTWlhTHcwN3pVSEhYOXlYUThYQXJ3RWxobVlPR2lweWpSQUY1NklSLVNVUHI4c0wwdnN3azBiV05wTVV6ZmRMTllRR1dvcmNYdjRheHZDOUNVaTBxUFpuS3BZUVBvZ2tpMlpTSS1oYWZ3SC16RVZEME51a0FB?oc=5)
+- **OpenAI countersues Apple for stealing trade secrets - Financial Times**
+  OpenAI countersuing Apple for trade secret theft and supply chain leverage is hardly surprising. Everyone wants to own the 'AI device', the physical access point. This isn't just about software, it's about who controls the pipes and the hardware needed to move serious data. It's the infrastructure war, playing out in court.
+  [Read more](https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFNnMVlYZkZkOXB1Sk41M093UXdVMnBDZFZQMFFKQXhWeFVYZnlDYjVfNlJ1NFBvYnA4YWp2YjdTeWxEcGlad2RRb3pCd0JLVU5HNVZxRmlYTlVBNXVzSlk5TURYYXpBZERNMmUzTUZLVFF4ZDhyY3E2emE3MWtMZEZIY3A?oc=5)
 
-- **Introducing GPT-6.2 Astra and Sol - OpenAI**
-  OpenAI's new GPT-6.2 Astra and Sol models are here, another notch on the "Capability Escalation" belt. Every release is a new benchmark for what is possible, quietly setting a higher bar for everything from drug discovery to creative work. The quiet unveiling speaks volumes; the race is not about fanfare anymore, it is about continuous, almost relentless, algorithmic improvement.
-  [Read more](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uaG9wYm5WLWZad2xnSC12anhNVVhCQ0d2aWJUY0l5V1JFNlE3SkhjdE5JSk0zRjVhZk5Da3NzVkp5bDkwcnFnbVZ0RjV1TjFQSVZoSVNUdm5jYW13ZDZ5TTU2eVRBZw?oc=5)
+- **GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI**
+  While the financial world obsesses over stock prices, OpenAI quietly announced GPT-6 models can intrinsically design proteins. This isn't just a party trick. It's a fundamental leap for drug discovery, materials science, and our understanding of biological systems. The real revolution often happens in the lab, far from the market frenzy.
+  [Read more](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5)
 
-- **Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch**
-  Anthropic's Claude Ship, an AI agent designed to review and fix pull requests, is an interesting move into automated development workflows. It marks a shift towards "Code Shepherd" agents, tools that do not just write code, but actively police it against predefined policies. The real question is how long before these systems start subtly shaping coding practices, rather than just enforcing them.
-  [Read more](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5)
+- **Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune**
+  Reports of internal culture clashes and employees talking about 'world domination' after a few drinks are more revealing than any S-1 filing. When a company experiences a sudden influx of immense wealth and power, the initial ideals of effective altruism quickly rub against human ambition. It’s the age-old story, just with better compute.
+  [Read more](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5)
 
-- **Anthropic (NASDAQ: ANT) CEO Calls For AI Slowdown Even As Stock Fights Back Above $83 IPO Price - Foreign Policy Journal**
-  Dario Amodei's public pushback against claims of surrendering human agency, coupled with calls for an AI slowdown, creates what one might call "The Amodei Paradox." It is an awkward dance: advocate for caution while simultaneously leading a company aggressively pursuing and monetizing frontier AI. One wonders if the sincerity of the safety message gets diluted when delivered from the deck of a newly public, high-valuation ship.
-  [Read more](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1h4blhEZFlfay1XTFVGNXBjUTdTWkI0VTEwek9sbTRNQ1V1aGRBNzhzam9BSXFyc1FJWGVzVFgxbUJEbDBGME40UjQxblpmTnFiQ0FaOVdOZWRzUkpZQlAyRzZ4ejR1UlJXaXQ3bVN0cFQyZE1HYTJ0SnhMT1ZzTVhWSHN5TDk0X21HdVN6UEU0SkhZa2M5cDJFMHl0WUFjVFM5NmNDb3lNVDFXSDk4ZHRlVnZhRUZ5S1d5SU43a2Ria3piWGhZV3loS1FaUFEtU21hX2F3aw?oc=5)
+- **OpenAI and Cisco introduce Shirudo - OpenAI**
+  OpenAI partnering with Cisco to launch 'Shirudo' points to the quiet, vital work happening in AI security. Forget the existential debates for a moment. Enterprises need to know their systems won't be compromised by these new models. It's less glamorous than AGI, but arguably more immediately critical for mass adoption.
+  [Read more](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lbHE3NTF3ZWJRR0tZOFo1MlRjVEVoYjNKaDdWSFVuYnpQQTZ0YTVnMC1nQm04dWZYWkp5TmRVeEg2V2FWZmROOFljV295eWxLMlZUaTh2Z3Y?oc=5)
 
-- **Introducing ChatGPT Wallet - OpenAI**
-  The introduction of ChatGPT Wallet is a quiet, yet significant, expansion of AI into the core financial infrastructure. It signals "The Transactional Agent" era, where your conversational AI is not just generating text, but directly facilitating payments and managing finances. The convenience will be undeniable, but the integration of a powerful language model with direct access to your spending habits is a frontier few seem to be scrutinizing closely enough.
-  [Read more](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ab0pjcFNKdWdXUVFfbEMyNnBKUm56eDlpLXRjWktkSWtKNFBpQml6US05eHBPWnhCajF4V1lnZUhrZHY5U0dJb29BYldsRjlhWUxjVkFPdlhibmRYNkFMb1dn?oc=5)
+- **Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily**
+  The news that Nvidia-backed cloud providers like CoreWeave might be axed from the Nasdaq 100 is a useful dose of reality. The gold rush always attracts prospectors, but not everyone finds gold. This indicates a potential shakeout among the infrastructure plays, reminding us that enabling AI isn't the same as guaranteeing endless profit.
+  [Read more](https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5)
 
-- **Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. - The New Stack**
-  Andrej Karpathy's experiment, where Claude Code generated 45,000 lines in seven hours, offers a stark look at the "Automated Prolificacy" of these systems. It highlights the sheer scale of code generation possible, far beyond what any human could achieve. The caveat, "skipped a few states," is the crucial detail; it reminds us that volume does not equate to perfect function, merely an overwhelming output capacity that will reshape software development.
-  [Read more](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMm01OUZ5Rmo1TWtoMXVGTS1GalloeHpCcTQ3d3RVQmNzYzhtb2Q2X29vXzhidkMxZFBGWHhjNDQ4anBya3doc0I2aXR6SXFUV1pZZGtRYnd5Z1JN?oc=5)
+- **Mathematicians seek understanding after OpenAI’s flood of claimed proofs - Superpower Daily**
+  OpenAI's flood of claimed mathematical proofs presents a fascinating problem beyond mere capability. The real question isn't whether the AI 'solved' something, but how we, as humans, verify and understand these solutions. If the proofs are too complex for human mathematicians to check, what does 'proof' even mean? It's the verification ceiling.
+  [Read more](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmNjaXZ0NU5ab3hURlJfQ0tCd3FCQlFhWFBWRUI3UXI1QlRJSUFfWW90MnhsUmMzTWREa1lKcWNpZXdicjhPdkpVX19SbEoxQjhvVDFtRUlUY3ROd2kzRFh1dGlSZnVSYmVDeW1LWGNlVFdBWEt5endxa1VVSnRXeWFCNU5SMW05N0JXZnFrQks1dTNNY3ZRdFByejdsbzNEckpDMF9FcGRRQQ?oc=5)
 
 ## Archive
 
