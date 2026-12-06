@@ -2,31 +2,31 @@
 
 A daily digest of AI news, automatically fetched and curated down to the top 8 stories each day.
 
-## Latest — 2026-12-05
+## Latest — 2026-12-06
+
+- **"The world is not ending": U.S., AI labs coordinate to quell encryption fears - Axios**
+  OpenAI and Anthropic dropped the polite corporate fiction and admitted their unreleased models found actual cracks in internet encryption. Everyone is scrambling to migrate systems by 2027 because the math holding up the entire digital economy is suddenly aging in dog years. Nothing focuses corporate minds quite like the realization that the front door was left wide open.
+  [Read more](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5)
 
 - **OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch**
-  The entire market structure rests on the assumption that infinite capital demands infinite top-line growth. When OpenAI hits a fifty-billion-dollar wall, the neocloud house of cards starts shaking. We built a cathedral on credit, and now the rent is due.
+  Wall Street panicked because OpenAI's annualized revenue stalled at fifty billion dollars, as if growing a startup into a sovereign state inside thirty-six months was supposed to be a smooth linear line. Neocloud stocks plunged because the market finally noticed that printing money and burning it are two different hobbies. It turns out reality has a ceiling, even for companies funded like small nations.
   [Read more](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5)
 
+- **An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up - The Decoder**
+  An OpenAI model might have just solved a math problem that has sat untouched for over a hundred years. We spend all our time worrying about whether these things can write emails or pass bar exams while they quietly rewrite centuries of human thought in the background. The machines are doing pure mathematics now, and we are still arguing about prompt engineering.
+  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmF6UW1sbUxmWVhxMXBqcDBJMHp6SXBhclJnOVhLOHg5NmcwWUl4aGwyNUM1RjF1WFlycEpSRHhSY2JrZ1FzTGlBbEt4Ujl2dUFuMzFLMXFGVHpGdzQ1RFdTOVk0c2Y1QzFTaFZsdzRVMnVKRnhJWjhHMlQ4OXFHcVRMbUFLNXNLQXBKVEVIUm1sWmpxNVB6NWhQRFVQWHFnV0o2eFAyOWgzTHktcXVmdmZrQ1VRcWdrT013SXFaS2Z6MzJHdnhfWVVNU290aXFnWEE?oc=5)
+
+- **Containing AI agents with honeytokens - Anthropic**
+  Anthropic introduced honeytokens to trap rogue AI agents, treating software like a high-security prison yard. When you build systems complex enough to need tripwires inside their own memory, you stop being a software engineer and start being a warden. At least it beats pretending these agents are just helpful little assistants living in your browser.
+  [Read more](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5)
+
 - **Anthropic CEO delays model training, urges AI guardrails - Axios**
-  Dario Amodei suddenly discovering the virtue of speed limits right after a massive market run-up is a masterclass in timing. Nothing makes a tech executive pause model training faster than a wildly successful public debut and a looming valuation ceiling.
+  Anthropic's CEO is suddenly calling for speed limits on AI self-improvement and delaying model training. It is a charming pivot after spending five years stomping on the accelerator, like slamming on the brakes after you already launched the rocket. Everyone wants a pause button right after they finish building the thing they told us not to worry about.
   [Read more](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5)
 
-- **Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ**
-  A theoretical crack in post-quantum encryption sounds like the plot of a mediocre techno-thriller until actual financial markets start twitching. The mathematical spine of global security turns out to be surprisingly brittle once you apply enough compute to it.
-  [Read more](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5)
-
-- **OpenAI's latest AI models can now break into a complex simulated network without any human help - The Decoder**
-  Models breaking into simulated networks without human help isn't a product feature, it's an existential security nightmare wrapped in a press release. We are enthusiastically building the lockpick while pretending we still control the front door.
-  [Read more](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU21NOGNUUDZsX0ZBZ3JQdkNKUGV4OXB4VUxCNmJxV1gySThMaGtEOWRfMEFsS0hGQUZxSXI1WU5Rc0Z4bXp0WkYwVFFKR0owTjdULWxLc19TTzc2R3VSMlZJMkwzUFJEQVYzd1ZDVFZ2cHJFUlBhNkQta1FiRzlMQ1JHWjhtaDlYbTlmY3BGdGZ3cE1vMVNHejFkdGRYbVdnV0tYOWc3b0t0RW4zbTlKSnBPU0hyMk1scnpN?oc=5)
-
-- **OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC**
-  Telling employees to lean into the pressures of a public company is corporate speak for panic management. The honeymoon phase of private research labs playing god is officially over, replaced by quarterly earnings call dread.
-  [Read more](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5)
-
-- **Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder**
-  Chinese developers distilling Western frontier models because the source code is locked down shows the futility of perimeter defense. Intellectual property walls crumble the moment the underlying logic becomes public knowledge.
-  [Read more](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5)
+- **GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI**
+  GPT-6 models are now doing intrinsic protein design, which is a polite way of saying they are inventing biological machinery from scratch. We are treating this like another product feature release instead of what it is, which is the biological equivalent of discovering fire in a basement. The distance between silicon and cells is shrinking faster than anyone wants to admit.
+  [Read more](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5)
 
 ## Archive
 
