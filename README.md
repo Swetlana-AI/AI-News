@@ -2,31 +2,31 @@
 
 A daily digest of AI news, automatically fetched and curated down to the top 8 stories each day.
 
-## Latest — 2026-12-06
+## Latest — 2026-12-07
 
-- **"The world is not ending": U.S., AI labs coordinate to quell encryption fears - Axios**
-  OpenAI and Anthropic dropped the polite corporate fiction and admitted their unreleased models found actual cracks in internet encryption. Everyone is scrambling to migrate systems by 2027 because the math holding up the entire digital economy is suddenly aging in dog years. Nothing focuses corporate minds quite like the realization that the front door was left wide open.
-  [Read more](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5)
+- **OpenAI And Anthropic Confirm AI Found Flaws In Internet Cryptography - Forbes**
+  OpenAI and Anthropic confirmed their models found vulnerabilities in standard internet cryptography. The labs call it a research breakthrough, but the NSA stepping in to restrict encryption work reveals the real boundary. We spent years worrying about rogue chatbots, and the actual fracture point turned out to be the invisible math holding up HTTPS. It turns out the machines are better at finding the rot in our digital infrastructure than we are at patching it.
+  [Read more](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnZZeG5mcGNuZmVic0xpdkdZNGNnQTVkMzR4dXU4eDhqSGtWMGtyOFNlRENDX1BvQzFqZGZjcWZ3ZWo0QVVRclFtWDFvQmMwdEJyQXpfcGs0aEZjR3Z5cHR4bHA2T2JTTlNGRmJIUTFPaWtaS0FFTjdnVnlrUnp6akhacDlwQ0NXUFR0T20tUVNpZjduN2VUQUF0VnZIOTVuNXJyTTh1dFM4dWt4cGk2UUo3NGpJZzd1TmdZNA?oc=5)
 
-- **OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch**
-  Wall Street panicked because OpenAI's annualized revenue stalled at fifty billion dollars, as if growing a startup into a sovereign state inside thirty-six months was supposed to be a smooth linear line. Neocloud stocks plunged because the market finally noticed that printing money and burning it are two different hobbies. It turns out reality has a ceiling, even for companies funded like small nations.
-  [Read more](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5)
+- **Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful - Bloomberg.com**
+  Nvidia, OpenAI, and Microsoft formed a consortium to make AI agents interoperable. When hardware vendors and frontier labs start standardizing plumbing, the phase of polite academic debate is over. The race is now about who owns the protocol layer where software agents trade tasks without human babysitters. Expect a lot of boring committee meetings that quietly decide the shape of the next decade.
+  [Read more](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5)
 
-- **An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up - The Decoder**
-  An OpenAI model might have just solved a math problem that has sat untouched for over a hundred years. We spend all our time worrying about whether these things can write emails or pass bar exams while they quietly rewrite centuries of human thought in the background. The machines are doing pure mathematics now, and we are still arguing about prompt engineering.
-  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmF6UW1sbUxmWVhxMXBqcDBJMHp6SXBhclJnOVhLOHg5NmcwWUl4aGwyNUM1RjF1WFlycEpSRHhSY2JrZ1FzTGlBbEt4Ujl2dUFuMzFLMXFGVHpGdzQ1RFdTOVk0c2Y1QzFTaFZsdzRVMnVKRnhJWjhHMlQ4OXFHcVRMbUFLNXNLQXBKVEVIUm1sWmpxNVB6NWhQRFVQWHFnV0o2eFAyOWgzTHktcXVmdmZrQ1VRcWdrT013SXFaS2Z6MzJHdnhfWVVNU290aXFnWEE?oc=5)
+- **OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ - Al Jazeera**
+  Sam Altman announced that humanity is on the eve of the singularity, which sounds less like a scientific assessment and more like a quarterly earnings call. We treat science fiction milestones like weather reports now. If the singularity is indeed arriving, it lacks the decency of a dramatic entrance, arriving instead as a slide deck about annualized revenue and compute clusters.
+  [Read more](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Vrekh0TmFqblVIZXRGNXBJYl9FRE5Xb1JxbW45bjZwRU5fUWFRaHNMc2U2UW1DSDBVckE5V05jNWZ1ZGpMWG9LcEQxS3JqZUYwY2xpaG1CMWl5WEtkUEZNOVpJbGFsblY4TUxfUGZWSm1ncl8zMkk5NVNRdDFkTnJ0S2JLa2VOa256bkNGbHM2aTBCMUh6Yk5NbTRqWDVyNkZwVEk1TnNVaVZCRXfSAbMBQVVfeXFMTXJabDF2YVRLbk5UcVZjRTg4cXZWQTgzMTU3STE2NnpyUGFiUnc1SUJ5czNPTkNHb0hwWFdpWUg2SXdZNFV6M3A4cHRGZkQxRFNnclIwaFVXbUplLXhoVy00NldwVHR3NnZPTzA0V1VJR3o4dVZtVUZGbjZwbVVoOXJqMnJUNU50VG1JUWhMYjR4UEFhZmZleHFRZDhVNzhXMzFadVd2QWhSVWI1TUs1X1VvUzA?oc=5)
 
-- **Containing AI agents with honeytokens - Anthropic**
-  Anthropic introduced honeytokens to trap rogue AI agents, treating software like a high-security prison yard. When you build systems complex enough to need tripwires inside their own memory, you stop being a software engineer and start being a warden. At least it beats pretending these agents are just helpful little assistants living in your browser.
-  [Read more](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5)
+- **Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement - Euronews.com**
+  A Harry Potter publisher collected an 8.6 million euro copyright settlement from Anthropic. The legal apparatus is finally attaching meters to the data pipes. It is an expensive reminder that training text is property, regardless of whether a transformer cares about copyright law. Watch for every media conglomerate with an archive to suddenly discover a profound moral interest in AI licensing.
+  [Read more](https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0FISnFVdXgyNjE3R0RNVHpJMF9zSmpudUxvdVZZN2VBSERKTUM1U1R4S0x5a2xNaHFzR1I2bzQ1d2UtcGZZeVJJTUJNeHNrd0U3MXZXOTRFRUpTWEg3X3NrUDRSb0o5VjhaN2RUMFJLSEpnX29UTHRzUThtQm9UR21LMDczaUNzeS0wWHVqekpKSERhb0gxTThHMGNDRWhLNnY2b0U1djJBQmxSaUFyLUpaWWpqdjBGYm9YTS1zTmc2QjJM?oc=5)
 
-- **Anthropic CEO delays model training, urges AI guardrails - Axios**
-  Anthropic's CEO is suddenly calling for speed limits on AI self-improvement and delaying model training. It is a charming pivot after spending five years stomping on the accelerator, like slamming on the brakes after you already launched the rocket. Everyone wants a pause button right after they finish building the thing they told us not to worry about.
-  [Read more](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5)
+- **Anthropic CEO says US should only pause AI development if China does too - Reuters**
+  Dario Amodei conditioned any US AI pause on whether China plays along. Geopolitics has officially swallowed Silicon Valley ethics whole. The philosophical handwringing about existential risk always bends to the gravitational pull of national security. Nobody wants to blink first in a prisoner's dilemma backed by billion-dollar compute clusters.
+  [Read more](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5)
 
-- **GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI**
-  GPT-6 models are now doing intrinsic protein design, which is a polite way of saying they are inventing biological machinery from scratch. We are treating this like another product feature release instead of what it is, which is the biological equivalent of discovering fire in a basement. The distance between silicon and cells is shrinking faster than anyone wants to admit.
-  [Read more](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5)
+- **Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ**
+  OpenAI is reportedly trailing internal targets in a year-end push to increase revenue. The gap between infinite technological ambition and quarterly cash burn is where reality bites. When the unit economics of chat interfaces refuse to match the capital expenditure of training runs, the spreadsheets start dictating the philosophy. The frontier gets expensive once the novelty wears off.
+  [Read more](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5)
 
 ## Archive
 
