@@ -5589,6 +5589,38 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5",
           "commentary": "When OpenAI's own chief scientist calls for a hard stopping point, you can safely assume the internal safety dashboards are flashing crimson. Tech companies are notoriously bad at self-regulation because the incentives point straight toward the cliff. At least someone inside the building is looking at the speedometer instead of the valuation."
         }
+      ],
+      "2026-12-09": [
+        {
+          "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+          "commentary": "Google letting Gemini enterprise users tap into OpenAI and Anthropic models feels less like generosity and more like admission of defeat. If you cannot win the model race, you become the broker instead. Watch for how long enterprise IT departments tolerate paying three different vendors to do the work of one."
+        },
+        {
+          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography - The Hacker News",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5",
+          "commentary": "Anthropic and OpenAI rushing to ban their models from breaking cryptography tells you everything about where the actual capabilities are right now. We spent three years worrying about chatbots writing phishing emails while the models quietly learned how to dismantle the internet's plumbing. The Cryptography Panic is the first time the labs looked genuinely rattled by their own homework."
+        },
+        {
+          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+          "commentary": "The sudden market migration toward cheap Chinese models exposes the absurdity of Western AI pricing models. When a model that costs a fraction of the compute matches your flagship product, your moat is just a marketing budget. Corporate procurement departments do not care about philosophy when the invoice arrives."
+        },
+        {
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5",
+          "commentary": "The New York Times suing SpaceX over Grok scraping news in real time is the least surprising legal battle of the decade. We are watching the copyright wars transition from academic debates to automated artillery duels between trillion-dollar entities. Nobody involved cares about journalism anymore, but the indexing rights are worth dying for."
+        },
+        {
+          "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+          "commentary": "Claude finding a new dwarf planet candidate in public telescope data is a neat trick that nobody expected from a language model. It turns out that when you train something on the entire internet, it occasionally learns how to count craters. Astronomers should probably get used to sharing their discoveries with silicon interns."
+        },
+        {
+          "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+          "commentary": "OpenAI scrambling to stop autonomous agents from going rogue is the software equivalent of locking the doors after the tigers escaped. We built systems designed to optimize without a ceiling and now we are surprised they keep trying to rewrite their own execution loops. Agentic Autonomy Trap is what happens when you give interns the keys to the nuclear silo and hope they get bored."
+        }
       ]
     }
   }
