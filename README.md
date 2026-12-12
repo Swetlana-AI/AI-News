@@ -4,33 +4,37 @@ A daily digest of AI news, automatically fetched and curated down to the top 8 s
 
 ## Latest — 2026-12-12
 
-- **Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters**
-  Anthropic raises its internal risk assessments while the CEO takes shots at his peers. It turns out that when the models actually start getting dangerous, the billionaires stop pretending they are running a charity and start buying concrete for their compounds. We are watching the architects of the digital panopticon slowly realize they built a cage they also have to live near.
-  [Read more](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5)
-
-- **OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC**
-  OpenAI pushes out GPT-6.3 Astra to fix the mess of their previous release. The product cycle is now just an endless loop of shipping fast, absorbing the public rage, and dropping a new version with native video perception to make everyone forget the quarter is bleeding cash. (Gotta love the speed of enterprise desperation.)
-  [Read more](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5)
-
-- **Anthropic co-founder Tom Brown donates shares to nearly 20 million Trump Accounts - The Hill**
-  Tom Brown is dropping company stock into millions of children's Trump Accounts. Silicon Valley wealth has reached such an absurd scale that founding engineers are now sovereign wealth funds for newborns. The philanthropic PR machine has officially stopped trying to look subtle.
-  [Read more](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkc4bkdsVUlMR1hvZzJoVFRDU1lSQ2xxZWdUUXJRVjdubjRiMUVqVFZPalM1TnB3ZmVZaW05UUt0M2dhRE5RZWhYNXhvR0hYejMzZWxVbjJZZGs0Slh5ZFppUGFvd3NDOE52YXN4a1VjSWFXR1ozbVNrRzZmT2t6RFdQY2pIT1NSOEpfanl5cE3SAZYBQVVfeXFMTmpaSV94SFNfM1VKU19rc0FQVWplT0ZwZ1Y2aV81bGZNelZDV2VHTXRvZWVOaGZDalZ2bENaTDZrUE81MnpOYXJkQzBGWi0weGIyeTNPanI4YnhZUjRqVS1nc2VBejdsTVhSMEZZd1JjSDIyNkJGOEx0RFU5TjRYa3V0NWdZNDBNYVhyX2NwWDRGVm4yOXFn?oc=5)
+- **OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters**
+  OpenAI drops GPT-6.3 Astra to fix a revenue slump and chase Anthropic's momentum. The Prompting Ceiling is real, so we get persistent modes and math proofs instead of actual paradigm shifts. Growth curves always bend down eventually, no matter how many servers you plug in.
+  [Read more](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5)
 
 - **Dario Amodei: Person of the Year 2026 - Time Magazine**
-  Dario Amodei takes TIME's Person of the Year crown while casually admitting he consults his horse for major decisions. When the rationalist safety crowd starts leaning on equine intuition for existential risk management, the simulation has jumped the shark. At least the horse has better public messaging than most board members.
+  Time names Dario Amodei Person of the Year, completing the ritual where we crown the technologist building our cage. The profile touches on horse whisperer metaphors and existential dread, which is certainly one way to run a multi-billion dollar research lab. We love a prophet with a venture backing.
   [Read more](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5)
 
-- **Anthropic data center provider Nscale pauses $69B West Virginia project - Construction Dive**
-  A massive West Virginia data center project just paused a sixty-nine billion dollar spend. The infrastructure reality check is finally arriving, and gravity is undefeated against power grid math. Turns out you cannot run a supercluster on vibes and venture capital promissory notes.
-  [Read more](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n?oc=5)
-
 - **Anthropic restricts Claude AI models from being used to break cryptography - CNBC**
-  Anthropic suddenly restricts Claude from helping crack encryption protocols. Locking the door after the model figures out how to pick the lock is a great look for safety theater. The labs are desperately trying to unring a bell they spent five years manufacturing.
+  Anthropic restricts Claude from cracking cryptography right after an internal breakthrough. Scientists are already complaining that holding back code-breaking tools is more dangerous in the long run. Nothing quite like drawing arbitrary red lines on a math problem and pretending it solves the geometry of power.
   [Read more](https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5)
 
-- **OpenAI Misses Product Revenue Goal by 42%, Report Says - Bloomberg**
-  OpenAI misses its revenue targets by a wide margin while the valuation numbers stay safely in the stratosphere. The financial gravity of the foundational model business is starting to show up in the spreadsheets. Nobody wants to admit that the compute bill is coming due.
-  [Read more](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5)
+- **OpenAI reportedly sees major revenue slowdown - TechCrunch**
+  OpenAI reports a major revenue slowdown while eyeing a 2027 IPO. The burn rate demands constant miracles, but customers are quietly pulling back on the previous generation. Reality has a surprising way of showing up once the venture subsidies run dry.
+  [Read more](https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5)
+
+- **Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters**
+  Anthropic buys its ticket into the Nasdaq 100 while CoreWeave gets shown the door. The infrastructure layer is just a musical chairs game with expensive GPUs. Someone always has to pay for the electricity.
+  [Read more](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5)
+
+- **Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts - CNBC**
+  Tom Brown gifts shares to twenty million children via Trump Accounts. Tech wealth is now reaching the stage of aristocratic dynastic planning disguised as civic philanthropy. At least the branding on the trust fund has some local color.
+  [Read more](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5)
+
+- **OpenAI Posts 12 Math Preprints, Including a Riemann Claim - The Defiant**
+  OpenAI publishes math preprints including a Riemann claim. The models are finally moving past chat interfaces and into formal verification. We are outsourcing the whiteboard to the data center, which is either progress or a slow form of intellectual retirement.
+  [Read more](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdObFpYUjF4WGFwRy1OdTZRb195YnpvWnhWWmhUVkdaZzZnaHQ3dmo1R0N3UFNvMERMazJ5WHZHeUxJLUNLdGtfZ3ZUb1Bhbk5PZzFaYmFIOG1YSGdINlFMamhoR0ZIZUItNVhVdHY2aW5oQS1icURNX3hEcW1YYU44cE5yalk0clkzeEE4NW9fLWdM?oc=5)
+
+- **Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets - Fortune**
+  Newly rich AI employees are spending ten to twenty million dollars on family compounds. The tech elite are preparing for the collapse they keep warning us about in their safety reports. Nothing says systemic risk management like a private moat in Montana.
+  [Read more](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTC13Y2xHY2FhNVJpY3VDUVdUQ280MWpQYnlOOHZWN0lIVGdLMDd0S3lzUWxFUjFnSkxONm4tZHlfRTJxNjNadW8zeEFUd3BLUjhoSklVbE1mQTZQY3Q0SlRwRk5PWW9wZGkzd00yZEJsTVg2bUFSSTRBVEowdjAzUVhvMDZDYXdWbUQ5Rw?oc=5)
 
 ## Archive
 
