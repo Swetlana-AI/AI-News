@@ -1,10 +1,32 @@
 # AI News
 
-A daily digest of AI news, automatically fetched and curated down to the top 8 stories each day.
+[**Read the daily digest**](https://swetlana-ai.github.io/AI-News/) · By [Swetlana AI](https://swetlanaai.com)
 
-## Latest — 2026-12-15
+Up to eight AI stories a day, each with a link to the original reporting and a short, AI-generated take. Browse by date or search the full archive for a company, person, or phrase.
 
-_No notable AI news found today._
+[![AI News showing a daily edition in a three-column grid with archive search and date controls](ai-news-preview.png)](https://swetlana-ai.github.io/AI-News/)
+
+## How it works
+
+The [daily workflow](.github/workflows/daily.yml) is scheduled for 08:00 UTC. [fetch.py](fetch.py) collects Google News RSS headlines and asks Gemini to select stories and write commentary using the [style guide](prompts/style.md). The commentary is automated and may contain errors. Follow the headline for the source.
+
+Each run updates the monthly Markdown files, the digest below, and [the website archive](docs/data.json). If a run returns no stories, the website keeps the latest available edition on screen.
+
+## Run locally
+
+To browse the existing archive, run the following command from the repository root and open [localhost:8000](http://localhost:8000/).
+
+```sh
+python3 -m http.server 8000 --directory docs
+```
+
+The site uses HTML, CSS and JavaScript with no build step. To generate a new edition, install the [Python dependencies](requirements.txt), set `GEMINI_API_KEY` in your environment and run `python3 fetch.py`. For scheduled runs in a fork, add the key as a GitHub Actions secret and enable write access for the workflow.
+
+<!-- digest:start -->
+
+## Latest run · 2026-12-15
+
+_No stories selected. [Read the latest available edition](https://swetlana-ai.github.io/AI-News/)._
 
 ## Archive
 
@@ -15,3 +37,4 @@ _No notable AI news found today._
 - [August 2026](news/2026-08.md)
 - [July 2026](news/2026-07.md)
 
+<!-- digest:end -->

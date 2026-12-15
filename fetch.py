@@ -178,21 +178,22 @@ def format_archive_section():
 
 
 def update_readme(day, stories):
-    header = (
-        "# AI News\n\n"
-        "A daily digest of AI news, automatically fetched and curated down to the "
-        f"top {MAX_STORIES} stories each day.\n\n"
-    )
-    content = header + f"## Latest — {day.isoformat()}\n\n"
+    with open(README_PATH, encoding="utf-8") as f:
+        readme = f.read()
+    start = "<!-- digest:start -->"
+    end = "<!-- digest:end -->"
+    before, remainder = readme.split(start, 1)
+    _, after = remainder.split(end, 1)
+    content = f"## Latest run · {day.isoformat()}\n\n"
     if stories:
         for s in stories:
             content += f"- **{s['title']}**\n  {s['commentary']}\n  [Read more]({s['link']})\n\n"
     else:
-        content += "_No notable AI news found today._\n\n"
+        content += "_No stories selected. [Read the latest available edition](https://swetlana-ai.github.io/AI-News/)._\n\n"
     content += format_archive_section()
 
     with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write(content)
+        f.write(f"{before}{start}\n\n{content}{end}{after}")
 
 
 def update_data_json(day, stories):

@@ -3,301 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI News</title>
-<meta name="description" content="A daily digest of AI news, curated and annotated automatically.">
+<title>AI News • Daily digest by Swetlana AI</title>
+<meta name="description" content="Browse daily AI headlines and short AI-generated commentary from Swetlana AI. Search past editions and open the original reporting.">
 <style>
-  :root {
-    color-scheme: light dark;
-    --bg: #faf8f5;
-    --bg-card: #ffffff;
-    --text: #1c1a17;
-    --muted: #6b6560;
-    --border: #e6e1d9;
-    --accent: #a1421f;
-    --accent-soft: #f3e4dc;
-    --cheese: #eab308;
-    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #16140f;
-      --bg-card: #1f1c17;
-      --text: #ece7de;
-      --muted: #97918a;
-      --border: #322d26;
-      --accent: #e08a63;
-      --accent-soft: #2b211b;
-      --cheese: #ffd23f;
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  header.site {
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    background: var(--bg);
-    z-index: 10;
-  }
-  .site-inner {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 1.25rem 1.5rem;
-  }
-  .site-title {
-    font-family: var(--serif);
-    font-size: 1.6rem;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    margin: 0;
-  }
-  .site-byline {
-    margin: 0.3rem 0 0;
-    font-size: 0.88rem;
-    color: var(--muted);
-  }
-  .site-byline a {
-    color: var(--cheese);
-    font-weight: 700;
-  }
-  .site-tagline {
-    margin: 0.3rem 0 0;
-    color: var(--muted);
-    font-size: 0.92rem;
-  }
-
-  nav.months {
-    display: flex;
-    gap: 0.4rem;
-    overflow-x: auto;
-    padding: 0 1.5rem 1rem;
-    max-width: 720px;
-    margin: 0 auto;
-    scrollbar-width: thin;
-  }
-  nav.months a {
-    flex: 0 0 auto;
-    font-size: 0.82rem;
-    color: var(--muted);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 0.3rem 0.75rem;
-    white-space: nowrap;
-  }
-  nav.months a:hover, nav.months a.current {
-    color: var(--accent);
-    border-color: var(--accent);
-    text-decoration: none;
-  }
-
-  main {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem 5rem;
-  }
-
-  .latest-badge {
-    display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    border-radius: 4px;
-    padding: 0.15rem 0.5rem;
-    margin-bottom: 0.75rem;
-  }
-
-  h2.month-heading {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: var(--muted);
-    margin: 2.5rem 0 1rem;
-    padding-top: 0.5rem;
-  }
-  h2.month-heading:first-of-type { margin-top: 0; }
-
-  .day {
-    margin-bottom: 1.75rem;
-  }
-  .day-date {
-    font-family: var(--serif);
-    font-size: 1.2rem;
-    font-weight: 700;
-    margin: 0 0 0.75rem;
-  }
-
-  .story {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 1rem 1.15rem;
-    margin-bottom: 0.75rem;
-  }
-  .story h3 {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    line-height: 1.35;
-    margin: 0 0 0.4rem;
-  }
-  .story h3 a { color: var(--text); }
-  .story p {
-    margin: 0 0 0.5rem;
-    color: var(--text);
-    font-size: 0.95rem;
-  }
-  .story .source {
-    font-size: 0.8rem;
-    color: var(--muted);
-  }
-
-  .empty, .loading {
-    color: var(--muted);
-    font-style: italic;
-    padding: 2rem 0;
-  }
-
-  footer {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 1.5rem 1.5rem 3rem;
-    color: var(--muted);
-    font-size: 0.82rem;
-    border-top: 1px solid var(--border);
-  }
+*{box-sizing:border-box}
+body{margin:0;background:#f3f4f6;color:#171923;font:16px/1.5 "Helvetica Neue",Arial,sans-serif}
+body>header,main,footer{width:min(1180px,91%);margin:auto}
+header,.brand,nav,.tools,.date,.meta,footer{display:flex;align-items:center;gap:12px}
+header,footer,.date,.meta{justify-content:space-between}
+header{padding:27px 0 23px;border-bottom:1px solid #d5d7de}
+a{color:inherit;text-decoration:none}
+header a:hover,footer a:hover{text-decoration:underline}
+.brand{font-size:clamp(34px,4vw,48px);font-weight:750;line-height:1;letter-spacing:-.065em}
+.brand svg{height:1em;width:1em;color:#5345df}
+.credit{font-size:14px;color:#545665;letter-spacing:0;font-weight:400;align-self:end;margin-bottom:5px}
+input,select,button{font:inherit;font-size:14px;color:inherit;background:white;border:1px solid #d9dae2;border-radius:10px;height:41px;padding:0 12px}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:#6555ed}
+button:disabled{opacity:.38;cursor:default}
+button{display:grid;place-items:center;width:41px;padding:0}
+svg{display:block}
+nav{gap:6px}
+.tools label{position:relative}
+.tools label svg{position:absolute;left:13px;top:11px;color:#686978;pointer-events:none}
+input{width:218px;padding-left:39px}
+.date{margin:26px 0 16px}
+h2{font-size:22px;letter-spacing:-.04em;margin:0}
+.count,.meta{font-weight:600;letter-spacing:.085em;text-transform:uppercase;font-size:11px;color:#626477}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article{background:white;border:1px solid #e1e2e8;border-radius:18px;position:relative;padding:22px 24px 23px;overflow-wrap:anywhere;transition:border-color .15s}
+article:hover,article:focus-within{border-color:var(--ink)}
+.meta{justify-content:flex-start;gap:10px;color:inherit;min-height:44px;padding-right:70px}
+.num{color:var(--ink);font-size:13px;letter-spacing:.02em;border-right:1px solid #d6d7df;padding-right:10px}
+.art{position:absolute;right:18px;top:12px;width:68px;height:66px;color:var(--ink)}
+h3{font-size:clamp(21px,1.8vw,25px);line-height:1.13;letter-spacing:-.038em;margin:17px 0 12px}
+h3 a:after{content:'';position:absolute;inset:0;border-radius:18px}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+p{margin:0;color:#575b6a;font-size:15px;line-height:1.52}
+.grid article:first-child{background:#242144;color:white;--ink:#bbb3ff!important}
+article:first-child p{color:#d5d4e6}
+article:first-child .num{border-color:#625f80}
+footer{padding:26px 0 35px;font-size:13px;color:#585c6a}
+footer a{white-space:nowrap}
+#status{padding:26px 0}
+@media(max-width:980px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+header{flex-wrap:wrap}
+}
+@media(max-width:760px){
+.tools{width:100%;margin-top:8px;gap:8px}
+.tools label{flex:1;min-width:0}
+input{width:100%}
+}
+@media(max-width:620px){
+.grid{grid-template-columns:1fr;gap:12px}
+header{padding:20px 0 16px}
+.tools{flex-wrap:wrap}
+.tools label{flex-basis:100%}
+nav,select{flex:1;min-width:0}
+h2{font-size:19px}
+.date{margin:20px 0 12px;flex-wrap:wrap}
+article{padding:18px 20px 22px}
+input,select{font-size:16px}
+footer{align-items:start}
+}
 </style>
 </head>
 <body>
-
-<header class="site">
-  <div class="site-inner">
-    <p class="site-title">AI News</p>
-    <p class="site-byline">by <a href="https://swetlanaai.com" target="_blank" rel="noopener">Swetlana AI</a> 🧀</p>
-    <p class="site-tagline">The important stuff, picked and annotated daily. No fluff, no duplicate headlines.</p>
-  </div>
-  <nav class="months" id="month-nav"></nav>
+<header>
+<div class="brand">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
+<g transform="rotate(-32 24 24)"><circle cx="24" cy="24" r="22"/><ellipse cx="24" cy="24" rx="12" ry="22"/><path d="M2 24h44M24 2v44M5 13q19 6 38 0M5 35q19-6 38 0"/></g>
+</svg>
+<a href="./">AI News</a><span class="credit">by <a href="https://swetlanaai.com">Swetlana AI</a></span>
+</div>
+<div class="tools">
+<label><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+<input type="search" id="search" placeholder="Search archive" aria-label="Search archive" disabled></label>
+<nav aria-label="Daily editions">
+<button aria-label="Older edition" id="older" disabled><svg width="16" height="16" aria-hidden="true"><path d="m11 2-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<select aria-label="Choose edition" disabled></select>
+<button aria-label="Newer edition" id="newer" disabled><svg width="16" height="16" aria-hidden="true"><path d="m5 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</nav>
+</div>
 </header>
-
-<main id="app">
-  <p class="loading">Loading…</p>
-</main>
-
-<footer>
-  Fetched from Google News and curated automatically each day.
-  <a href="https://github.com/Swetlana-AI/AI-News">Source on GitHub</a>.
-</footer>
-
+<main><p id="status" role="status">Loading editions…</p><div id="feed"></div></main>
+<footer><span>Google News headlines · AI-generated selection and commentary</span><a href="https://github.com/Swetlana-AI/AI-News">GitHub ↗</a></footer>
 <script>
-async function main() {
-  const app = document.getElementById('app');
-  const nav = document.getElementById('month-nav');
-
-  let data;
-  try {
-    const res = await fetch('data.json', { cache: 'no-store' });
-    data = await res.json();
-  } catch (err) {
-    app.innerHTML = '<p class="empty">Could not load news data.</p>';
-    return;
+const $ = selector => document.querySelector(selector);
+const input = $('#search'), picker = $('select'), feed = $('#feed');
+const colors = ['#594bdc','#da562c','#008977','#b83c7b','#3668cd','#9250c2'];
+function motif(i) {
+  const shape = i % colors.length;
+  let lines = '';
+  for (let j=0; j<13; j++) {
+    lines += [
+      `<ellipse rx="29" ry="13" transform="rotate(${j*14})"/>`,
+      `<ellipse rx="26" ry="10" cy="${j*3-18}" transform="rotate(32)"/>`,
+      `<rect x="-21" y="-21" width="42" height="42" transform="rotate(${j*7})"/>`,
+      `<circle r="${7+j*1.8}" cx="${12-j}" transform="rotate(-40)"/>`,
+      `<ellipse rx="11" ry="24" cx="${j*3-18}" transform="rotate(-35)"/>`,
+      `<path d="M0 -29 25 15 -25 15Z" transform="rotate(${j*9})"/>`
+    ][shape];
   }
-
-  const monthKeys = Object.keys(data.months || {}).sort().reverse();
-
-  if (monthKeys.length === 0) {
-    app.innerHTML = '<p class="empty">No news yet. Check back after the next daily run.</p>';
-    return;
-  }
-
-  const escapeHtml = (str) =>
-    String(str).replace(/[&<>"']/g, (c) => ({
-      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
-    }[c]));
-
-  const monthLabel = (key) => {
-    const [y, m] = key.split('-').map(Number);
-    return new Date(y, m - 1, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-  };
-  const dayLabel = (iso) => {
-    const [y, m, d] = iso.split('-').map(Number);
-    return new Date(y, m - 1, d).toLocaleDateString('en-US', {
-      weekday: 'long', month: 'long', day: 'numeric', year: 'numeric',
-    });
-  };
-  const splitTitle = (title) => {
-    const idx = title.lastIndexOf(' - ');
-    return idx === -1
-      ? { headline: title, source: '' }
-      : { headline: title.slice(0, idx), source: title.slice(idx + 3) };
-  };
-
-  nav.innerHTML = monthKeys
-    .map((key, i) => `<a href="#${key}"${i === 0 ? ' class="current"' : ''}>${monthLabel(key)}</a>`)
-    .join('');
-
-  let html = '';
-  let isFirstDay = true;
-
-  for (const monthKey of monthKeys) {
-    html += `<h2 class="month-heading" id="${monthKey}">${monthLabel(monthKey)}</h2>`;
-    const days = data.months[monthKey];
-    const dayKeys = Object.keys(days).sort().reverse();
-
-    for (const dayKey of dayKeys) {
-      const stories = days[dayKey];
-      html += '<section class="day">';
-      html += isFirstDay ? '<span class="latest-badge">Latest</span><br>' : '';
-      html += `<h3 class="day-date">${dayLabel(dayKey)}</h3>`;
-
-      if (!stories || stories.length === 0) {
-        html += '<p class="empty">No notable AI news that day.</p>';
-      } else {
-        for (const story of stories) {
-          const { headline, source } = splitTitle(story.title);
-          const link = escapeHtml(story.link || '#');
-          html += `
-            <article class="story">
-              <h3><a href="${link}" target="_blank" rel="noopener">${escapeHtml(headline)}</a></h3>
-              <p>${escapeHtml(story.commentary)}</p>
-              ${source ? `<div class="source">${escapeHtml(source)}</div>` : ''}
-            </article>`;
-        }
-      }
-      html += '</section>';
-      isFirstDay = false;
-    }
-  }
-
-  app.innerHTML = html;
-
-  window.addEventListener('scroll', () => {
-    let current = monthKeys[0];
-    for (const key of monthKeys) {
-      const el = document.getElementById(key);
-      if (el && el.getBoundingClientRect().top < 100) current = key;
-    }
-    nav.querySelectorAll('a').forEach((a) => {
-      a.classList.toggle('current', a.getAttribute('href') === `#${current}`);
-    });
-  });
+  return `<svg class="art" viewBox="-34 -34 68 68" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">${lines}</svg>`;
 }
-
-main();
+function tile(story,i) {
+  const card = document.createElement('article');
+  card.style.setProperty('--ink',colors[i%colors.length]);
+  card.innerHTML = motif(i) + '<div class="meta"><span class="num"></span><span></span></div><h3><a target="_blank" rel="noopener"></a></h3><p></p>';
+  const split = story.title.lastIndexOf(' - ');
+  card.querySelector('.num').textContent = String(i+1).padStart(2,'0');
+  card.querySelector('.meta span:last-child').textContent = split<0 ? 'AI News' : story.title.slice(split+3);
+  const link = card.querySelector('a');
+  link.textContent = split<0 ? story.title : story.title.slice(0,split);
+  if (/^https?:\/\//i.test(story.link)) link.href = story.link;
+  card.querySelector('p').textContent = story.commentary;
+  return card;
+}
+async function start() {
+  const response = await fetch('data.json',{cache:'no-store'});
+  if (!response.ok) throw Error(response.status);
+  const {months} = await response.json();
+  const days = Object.assign({},...Object.values(months));
+  const dates = Object.keys(days).filter(d=>days[d]?.length).sort().reverse();
+  if (!dates.length) {
+    $('#status').textContent = 'No editions yet.';
+    return;
+  }
+  const format = (d,opts) => new Date(d+'T12:00:00').toLocaleDateString('en-US',opts);
+  for (const d of dates) picker.add(new Option(format(d,{dateStyle:'medium'}),d));
+  picker.disabled = input.disabled = false;
+  function show() {
+    const key = location.hash.slice(1);
+    const date = dates.find(d=>d===key || d.slice(0,7)===key) || dates[0];
+    const query = input.value.trim().toLowerCase();
+    picker.value = date;
+    $('#older').disabled = date===dates.at(-1);
+    $('#newer').disabled = date===dates[0];
+    feed.replaceChildren();
+    for (const d of query ? dates : [date]) {
+      const stories = days[d].filter(s=>!query || (s.title+' '+s.commentary).toLowerCase().includes(query));
+      if (!stories.length) continue;
+      const section = document.createElement('section');
+      section.innerHTML = '<div class="date"><h2></h2><span class="count"></span></div><div class="grid"></div>';
+      section.querySelector('h2').textContent = format(d,{dateStyle:'full'});
+      section.querySelector('.count').textContent = stories.length===1 ? '1 story' : stories.length+' stories';
+      section.querySelector('.grid').append(...stories.map(tile));
+      feed.append(section);
+    }
+    $('#status').hidden = !!feed.childElementCount;
+    $('#status').textContent = feed.childElementCount ? '' : 'No matches. Try another name or keyword.';
+  }
+  function go(d) {
+    input.value = '';
+    if (location.hash==='#'+d) show();
+    else location.hash = d;
+  }
+  $('#older').onclick = ()=>go(dates[picker.selectedIndex+1]);
+  $('#newer').onclick = ()=>go(dates[picker.selectedIndex-1]);
+  picker.onchange = ()=>go(picker.value);
+  input.oninput = show;
+  window.addEventListener('hashchange',show);
+  show();
+}
+start().catch(()=>{ $('#status').textContent = 'Could not load the archive. Please refresh to try again.'; });
 </script>
-
 </body>
 </html>
