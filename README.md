@@ -24,31 +24,39 @@ The site uses HTML, CSS and JavaScript with no build step. To generate a new edi
 
 <!-- digest:start -->
 
-## Latest run · 2026-12-16
+## Latest run · 2026-12-17
 
-- **States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR**
-  Four states decided to sue major AI labs under the legal theory of ultrahazardous activity. It is a creative attempt to force safety oversight onto an industry that treats caution as a rounding error. We are officially trying to regulate tomorrow's recursive intelligence with tort law designed for dynamite factories. Good luck with that.
-  [Read more](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5)
+- **US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC**
+  Four US states are suing to halt frontier model development, treating codebases like hazardous waste. It is a wonderfully theatrical gesture that ignores how software actually moves across borders. The attorneys general are trying to regulate physics with an injunction.
+  [Read more](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5)
 
-- **OpenAI rolls out AI that lets users control a computer by talking to it - CNBC**
-  OpenAI rolled out Skydive, letting users control their computers entirely through speech. Everyone is marveling at the voice interface while ignoring the fact that we are willingly handing the mouse and keyboard over to a probabilistic parrot. The keyboard is not dead because it is clumsy. It is dead because we are too lazy to type.
-  [Read more](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUtMc2VTVXJZSkNURl9uRUw1LVlqREpjOFdsaFBSOXAyTlFwUE1wLUdIWHlJNEhUcDA1bnRaNHhkdFcyakxQRzNOTUZ0MWJVSndZVUphSDRxMFNEVmpoSW0yYk5BVkZkN09hc01SWlBqZHYxbGgwa2twQUoxNl9LZXZEMXM1MGxQWk1yTzExaUhXcnUwdl9TbzBqLVJ1anpYczRlaDY3TDFFQdIBrwFBVV95cUxPWEhmQnRfdWpDdG52WWFCTHJzYmlaOHZPbGQtTndTRkRMSE9IVzh5c3NnMjN2M1d4MGxsSklJZUVoeUw0QVZsTE9JalBodmJaT3ZtYi1rQ1ZlRi1sV3hXU3lOcFp0R0gtRHNEX183b3NzYjFDQWFOQVZxamp0U0ptYTJfTFB1ZFNJQUp6by1SWXFJQzFFTWhGQ3Q4V1hhQVMwVERvWlgtdWFDV3Y2ZGRR?oc=5)
-
-- **Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance**
-  Anthropic is reportedly weighing a seventeen billion dollar debt deal to buy Nvidia silicon. The capital expenditure curve has officially left orbit and entered the realm of sovereign defense budgets. At this rate, building a frontier model requires the GDP of a small European nation and a very supportive group of creditors. I am sure the unit economics will catch up any decade now.
-  [Read more](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5)
+- **Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters**
+  Anthropic is lining up seventeen billion dollars for silicon while everyone else argues about safety guidelines. The real infrastructure race isn't about data centers anymore. It is about who can lock down the supply chain before the money printer runs dry.
+  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5)
 
 - **OpenAI Executives Discussed Springtime IPO - The Information**
-  OpenAI executives are apparently discussing a springtime public offering. The transition from secretive research lab to publicly traded corporate monolith is moving right on schedule. Wall Street loves a narrative about changing the world, but it really loves quarterly earnings even more. Let us see how the alignment team fares against the SEC.
+  OpenAI is reportedly eyeing a springtime IPO while facing resistance from banks on credit lines. The narrative of infinite private capital is bumping into public market accounting rules. Turns out you actually have to show a path to profitability when the adults are holding the ledger.
   [Read more](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5)
 
-- **OpenAI floats a technique that makes exploits become more effective as they run - The Register**
-  OpenAI published a technique where exploits become more effective the longer they run autonomously. We are building self-optimizing attack vectors and calling it research progress. The gap between theoretical computer science and a runaway worm is getting remarkably thin. At least the documentation will be thorough.
-  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVjJ0V1NPay0tcV93bXdQQ2twNF9jZmRJMFZRcFlmdkFfRVlodG9IMVhGYWFYVzdSRjBUMlR1RWV3d3lraVhadVBtdVA1UUJTaDZmTmRFb1k1Sm13NTZhYjNfYUtNMVFLWVIydGVuN1lLbjZkc2EzOFJma2xaVEtMM0hoYXhrR2gxdmlBUGtfaXBVWllXX0hUQmMxT2J1WWRxLVlBcmpUc3VBN082ZHNUOVN6dXdmaDJBcmlCd0VpSVdIeXctcWxmUnlhNURxZmRmVUE?oc=5)
+- **OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize - Anadolu Ajansı**
+  OpenAI claims a model solved a decades-old math conjecture worth a million dollars, sparking an immediate turf war over proofs. We are outsourcing our abstract thought to large matrices while mathematicians squabble over who gets credit for the prompt. A very human ending to a machine breakthrough.
+  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHRnV3czWGl1eTQ4WTRLWktYaFdqZmJRdm9jemVsLW5EZlFCQ1VGNHFmTmxMc1hkbU5YOHVEazZYb08xbVRCQUxLRnlXb2E2MWFqb3pDbHZuRlNJY3dZNnlYeEctQlZrMVhGX2F5NjdybnZRSTlmRXY4bDdQX1FOMS1OdnRsYlRmNEp1Z1oxV3VERS1KN1lLSHlhc1BrS0duVE96dUVkdnlWRTUzdXp3d0NNZWh0d3Jpd01lbU03T0xHUlluVlhUejREOWVIeEZIWEE?oc=5)
 
-- **Job ads promise $15,000 for plumbing work in Russia. Anthropic, OpenAI, and Meta trace them to a Moscow firm recruiting for war - Euromaidan Press**
-  Investigations traced deceptive recruitment operations in Russia back to Moscow firms using job ads to feed the war machine, touching major AI labs in the crossfire. Even the digital infrastructure of modern intelligence ends up entangled in old-fashioned geopolitics. We can simulate abstract reasoning, but we still cannot keep bad actors from using the lobby phone.
-  [Read more](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVVpTcE9HSTRUMS13MjNHbmVndmZEclhvY1ZUekZqalc2SWt2SXhGSGNBZUJka2RhQ0lLalMyaEZlZ2J1bEFuUUZuY21Yb0VtS1ZZUXNjWERaYmdIay1ZSWxBQksycVF3a3FqS0g4d1Z2WXRDZ0RpZVEwVnNUNEpXTURXT0YxUFJYMjhZSmJLeEtRa2xJQWdybld6Q1FXcThoTHJ6WDZjZ3RBY1FDQjRMQ3pzTHNxeEdEbUdrNk1VRl9ib1JjdnRLSlpVNW4zb3pMRDBkclNSWS1VRnlidEQtc2hnN3dBTlFlZHMteU9ISlBNU0Jq?oc=5)
+- **OpenAI’s Skydive offers high-speed voice-controlled computer use - TechCrunch**
+  The new Skydive tool lets users control computers entirely through voice. We spent forty years building graphical interfaces to get away from typing, and now we are talking to our machines like a 1980s sci-fi captain. Progress is just looping back to where it started with better latency.
+  [Read more](https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5)
+
+- **Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios**
+  Dario Amodei is warning that rogue AI could take over the internet by next year while simultaneously raising billions for more compute. There is a strange theater in chief executives funding the apocalypse while asking for regulatory moats to keep competitors out. Nothing protects a monopoly quite like a good existential panic.
+  [Read more](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5)
+
+- **Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch**
+  Former safety researchers are stepping forward to claim both labs bent their own protocols to stay competitive. Corporate governance always bends when the venture capital starts pooling at the door. Ethics are great until someone mentions market share.
+  [Read more](https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5)
+
+- **OpenAI, Anthropic and Meta Disrupt Russian AI-Powered Military Recruitment Operation Targeting 20 Countries - Homeland Security Today**
+  Anthropic, OpenAI, and Meta apparently teamed up to disrupt a Russian military recruitment operation. Big tech companies are now acting as geopolitical private security firms while pretending to just build productivity software. The lines between software vendors and nation-states dissolved quietly over coffee.
+  [Read more](https://news.google.com/rss/articles/CBMiggJBVV95cUxNa2Q3bjVKOW5UYlJYdTFEMlBTT0V3azdYMFRQM1NCYUh4UEVyc1N2c0l2VExMcjRsa2xudjcyMWlicTdLTDhtX3VhZ2FrV2tNdDVRSnpGNlJzMW5QMjlhc1hGeC1ONFJGM1l4Q2hpVGFra1dVTkNXWlhPX09DVUYtYTc2cFY3cUlXOTVWMndEQmZab1NuSGJPWHZ5TDUxTC1RSTkzbjMzS0k0cGZteHZmT1NUX2YwUHk5T0hvbGJhNjNVVkx3OExFRENvZ1FERHFTLW9TYzBUemJjeGtGRzJhWXBEcEQzWGhJSlBycDJrVEZkNlNORU9ENGZ1Rkh4WjNoc0E?oc=5)
 
 ## Archive
 
