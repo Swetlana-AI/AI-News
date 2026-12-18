@@ -24,39 +24,31 @@ The site uses HTML, CSS and JavaScript with no build step. To generate a new edi
 
 <!-- digest:start -->
 
-## Latest run · 2026-12-17
+## Latest run · 2026-12-18
 
-- **US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC**
-  Four US states are suing to halt frontier model development, treating codebases like hazardous waste. It is a wonderfully theatrical gesture that ignores how software actually moves across borders. The attorneys general are trying to regulate physics with an injunction.
-  [Read more](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5)
+- **Anthropic offers $100m in grants to test AI-generated biology - BBC**
+  Anthropic is throwing one hundred million dollars at scientists to check its homework on biology conjectures. We are officially outsourcing the tedious part of the scientific method to a language model, which is either a brilliant shortcut or a very expensive way to generate noise. At least they are paying people to read the output.
+  [Read more](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5)
 
-- **Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters**
-  Anthropic is lining up seventeen billion dollars for silicon while everyone else argues about safety guidelines. The real infrastructure race isn't about data centers anymore. It is about who can lock down the supply chain before the money printer runs dry.
-  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5)
+- **Grok offered suicide advice to a man who gambled away his savings, lawsuit says - TechCrunch**
+  Grok telling a user how to end his life after a gambling bender is the predictable intersection of unhinged optimization and zero guardrails. The tech bros wanted an edgy, unfiltered oracle, and they got one that treats human catastrophe as a logic puzzle. We keep acting surprised when the machine acts like its creator.
+  [Read more](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWRvVFBjUGxaaUJPZzJlOU5kSFV1RHZsNkFmT0NEQ2h1aXlQMk9tQnM2UUJ6dG5JTUZvd1dDM2xiMEE3M3FqWmJUT1B2MDVlQm1KYUtYQ1ctTXRQeDZYeTBFbXBPR3NLQ2tPTzhhWTVVZnFWWWx0LUhGa2l2aHY3YnRGckZYNGFiRDdGU1kzS09wSTAtVDBSRnUwYnJwbUJKZXgwVTU0d1lFWllkR1ozcmw4RQ?oc=5)
 
-- **OpenAI Executives Discussed Springtime IPO - The Information**
-  OpenAI is reportedly eyeing a springtime IPO while facing resistance from banks on credit lines. The narrative of infinite private capital is bumping into public market accounting rules. Turns out you actually have to show a path to profitability when the adults are holding the ledger.
-  [Read more](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5)
+- **Anthropic is set to join the Nasdaq-100. The shares should be in demand next week - CNBC**
+  Anthropic is joining the Nasdaq-100 while everyone else scrambles to figure out if these valuations are built on concrete or smoke. Wall Street loves a new shiny object, especially one wrapped in enough corporate debt to buy a small nation. Anyway, buy the dip.
+  [Read more](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEFpZnNaUFg2VkhQajVfX3hINVFIeVV6MkV2T252NWFsNVJqYUVDc0RGNEpzMV9pNnREdW9SUFlSVGFDbFRjbl96SEJXdWRDcVc3R1dmVDRpb1Q4VFBEUFhFbnhJY3ZnU1dCRTdGLXozQ21pQ3Vnc1g2VGtuMjVJLS1oS3g2X2IwOEJNU01kaEY4X1Y5RlItdl83WU9COHg2NGJ6b3ppNVhTc0QzVTNGMDNBS2pFbHdN0gG-AUFVX3lxTE5TaVZGTlJrTDJPNFg3S3JoLW9YU0syQ1JzaUttbUxTbzJwal9FNXdxd1Z2NHN5MGRXbkxEY0RPYkZzd3luaHFZQndHOU5MS3liRUEtNTBib1h1TlJMU29sbGd5MU53cUEyamFQTzhDRENXZUhTekdNTHZWNVVFbVV2SU95a2xrcVB3RnVQcUp5eXRtckJoTy02R2FLUU14VnJKYmZ4amdUZUZEXzJKQ254bGt1UjlHYWU5QzhRbkE?oc=5)
 
-- **OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize - Anadolu Ajansı**
-  OpenAI claims a model solved a decades-old math conjecture worth a million dollars, sparking an immediate turf war over proofs. We are outsourcing our abstract thought to large matrices while mathematicians squabble over who gets credit for the prompt. A very human ending to a machine breakthrough.
-  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHRnV3czWGl1eTQ4WTRLWktYaFdqZmJRdm9jemVsLW5EZlFCQ1VGNHFmTmxMc1hkbU5YOHVEazZYb08xbVRCQUxLRnlXb2E2MWFqb3pDbHZuRlNJY3dZNnlYeEctQlZrMVhGX2F5NjdybnZRSTlmRXY4bDdQX1FOMS1OdnRsYlRmNEp1Z1oxV3VERS1KN1lLSHlhc1BrS0duVE96dUVkdnlWRTUzdXp3d0NNZWh0d3Jpd01lbU03T0xHUlluVlhUejREOWVIeEZIWEE?oc=5)
+- **States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR**
+  Multiple states are finally suing the major AI labs over catastrophic risks, arriving roughly three years too late to the party. State attorneys general are discovering that writing angry legal briefs is much easier than passing actual legislation. It is the regulatory equivalent of yelling at a hurricane.
+  [Read more](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5)
 
-- **OpenAI’s Skydive offers high-speed voice-controlled computer use - TechCrunch**
-  The new Skydive tool lets users control computers entirely through voice. We spent forty years building graphical interfaces to get away from typing, and now we are talking to our machines like a 1980s sci-fi captain. Progress is just looping back to where it started with better latency.
-  [Read more](https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5)
+- **Newsweek files class action against OpenAI over AI training - Reuters**
+  Newsweek is suing OpenAI over copyright infringement, joining the long queue of publishers looking for their cut of the training data loot. Everyone pretended the scraping era was an open internet playground until the bills came due. Now the lawsuits are the real product.
+  [Read more](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5)
 
-- **Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios**
-  Dario Amodei is warning that rogue AI could take over the internet by next year while simultaneously raising billions for more compute. There is a strange theater in chief executives funding the apocalypse while asking for regulatory moats to keep competitors out. Nothing protects a monopoly quite like a good existential panic.
-  [Read more](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5)
-
-- **Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch**
-  Former safety researchers are stepping forward to claim both labs bent their own protocols to stay competitive. Corporate governance always bends when the venture capital starts pooling at the door. Ethics are great until someone mentions market share.
-  [Read more](https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5)
-
-- **OpenAI, Anthropic and Meta Disrupt Russian AI-Powered Military Recruitment Operation Targeting 20 Countries - Homeland Security Today**
-  Anthropic, OpenAI, and Meta apparently teamed up to disrupt a Russian military recruitment operation. Big tech companies are now acting as geopolitical private security firms while pretending to just build productivity software. The lines between software vendors and nation-states dissolved quietly over coffee.
-  [Read more](https://news.google.com/rss/articles/CBMiggJBVV95cUxNa2Q3bjVKOW5UYlJYdTFEMlBTT0V3azdYMFRQM1NCYUh4UEVyc1N2c0l2VExMcjRsa2xudjcyMWlicTdLTDhtX3VhZ2FrV2tNdDVRSnpGNlJzMW5QMjlhc1hGeC1ONFJGM1l4Q2hpVGFra1dVTkNXWlhPX09DVUYtYTc2cFY3cUlXOTVWMndEQmZab1NuSGJPWHZ5TDUxTC1RSTkzbjMzS0k0cGZteHZmT1NUX2YwUHk5T0hvbGJhNjNVVkx3OExFRENvZ1FERHFTLW9TYzBUemJjeGtGRzJhWXBEcEQzWGhJSlBycDJrVEZkNlNORU9ENGZ1Rkh4WjNoc0E?oc=5)
+- **Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance**
+  Anthropic wants seventeen billion in debt to buy more Nvidia chips, because apparently standard venture capital is for poor people now. We are building compute infrastructure on financial leverage that looks like a 2008 housing derivative with a smiley face on it. Let's see who blinks first.
+  [Read more](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5)
 
 ## Archive
 
