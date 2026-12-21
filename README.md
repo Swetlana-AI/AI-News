@@ -24,7 +24,7 @@ The site uses HTML, CSS and JavaScript with no build step. To generate a new edi
 
 <!-- digest:start -->
 
-## Latest run · 2026-12-20
+## Latest run · 2026-12-21
 
 _No stories selected. [Read the latest available edition](https://swetlana-ai.github.io/AI-News/)._
 
