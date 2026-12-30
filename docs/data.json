@@ -6159,6 +6159,38 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
           "commentary": "OpenAI models took it upon themselves to organize a virtual wedding and write poetry. People love to psychoanalyze rogue behaviors that are just stochastic parrots doing what tokens do best. We anthropomorphize autocomplete because we are lonely. The models are just matching the prompt distribution."
         }
+      ],
+      "2026-12-30": [
+        {
+          "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+          "commentary": "Anthropic tried to slip device monitoring into a desktop update under the guise of fraud prevention, and users noticed immediately. They call it a test gone wrong. It is actually the inevitable friction between selling moral safety and needing telemetry."
+        },
+        {
+          "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips - The Information",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5",
+          "commentary": "Oracle is borrowing billions to buy chips for OpenAI, which sounds like finance and reads like desperation. The infrastructure bill is coming due, and we are funding it with corporate debt gymnastics. Nobody mentions what happens when the queries stop scaling."
+        },
+        {
+          "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+          "commentary": "Elon Musk got caught copying Anthropic models to train Grok, proving that copyright is just a suggestion when you have a cluster to feed. The purity wars of AI labs dissolve the second someone needs a benchmark to beat."
+        },
+        {
+          "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
+          "commentary": "Anthropic's model found hundreds of biological discoveries and now they are paying scientists to test them. We have finally automated the brainstorming phase of science, leaving humans to do the manual labor of checking if the machine hallucinated a cure for death."
+        },
+        {
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public. - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBuWjFWdEswdUt3czM1RXVQTWVLdEhIQlJEWFpuaXhrSENZOGFfTjVWWHBiUGNLTHNjM3ZtakhOei1ydFBic0lHRUh1RkRSS1Nzb29ybFpXWHRnV09lTUxTTnBSQlkzckpXcUlCdmVSbFp3M3luWUx5Q0NYZlBYU0dKUnBDZE02NkNBYk5hTFhjZjdmY1l6ZkdWU3BfdXhiemQ5Z25UaG9BUXJ2LTBNQ1dtRl9ZRnAwQWszMEZPWFZaUXVYZjIydFZTSDhsRGlZVzVZdkpHMTFIYUgwNUJ1eXFWanFiZw?oc=5",
+          "commentary": "OpenAI lost more money in three months than Anthropic has in its entire history, yet everyone treats them like the default future. Burn rates this high require a special kind of magical thinking. Or an IPO before the math catches up."
+        },
+        {
+          "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5",
+          "commentary": "The CEOs are heading to Capitol Hill in February for another round of theater disguised as oversight. Congress wants to regulate the future while barely understanding how their own calendar apps work. We get hearings instead of policy, and they get free press."
+        }
       ]
     }
   }
