@@ -24,31 +24,35 @@ The site uses HTML, CSS and JavaScript with no build step. To generate a new edi
 
 <!-- digest:start -->
 
-## Latest run · 2026-12-30
+## Latest run · 2026-12-31
 
-- **Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian**
-  Anthropic tried to slip device monitoring into a desktop update under the guise of fraud prevention, and users noticed immediately. They call it a test gone wrong. It is actually the inevitable friction between selling moral safety and needing telemetry.
-  [Read more](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5)
+- **Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says - Forbes**
+  SpaceX apparently used Claude to train Grok until Anthropic pulled the plug. Stealing your rival's output to train your own models is the digital equivalent of shoplifting from the store across the street and hoping the manager is blind. Of course, Musk claims he cut them off first, which is a neat narrative trick when you get caught with your hand in the cookie jar.
+  [Read more](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5)
 
-- **Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips - The Information**
-  Oracle is borrowing billions to buy chips for OpenAI, which sounds like finance and reads like desperation. The infrastructure bill is coming due, and we are funding it with corporate debt gymnastics. Nobody mentions what happens when the queries stop scaling.
-  [Read more](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5)
+- **Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios**
+  Anthropic quietly shipped a desktop tool that scanned user devices and immediately acted surprised when people got angry. Companies sell safety until safety requires looking at what is actually on the user's hard drive without asking. Trust is easy to manufacture in slide decks and much harder to maintain once the telemetry logs leak.
+  [Read more](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5)
 
-- **How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times**
-  Elon Musk got caught copying Anthropic models to train Grok, proving that copyright is just a suggestion when you have a cluster to feed. The purity wars of AI labs dissolve the second someone needs a benchmark to beat.
-  [Read more](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5)
+- **EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters**
+  Anthropic and Google both faced targeted cyberattacks aimed at code theft within days of each other. The supply chain for frontier models is just a digital highway patrolled by state actors and corporate spies who want the weights without paying the compute bill. Security is no longer a backend chore. It is the entire business.
+  [Read more](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5)
 
-- **Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine**
-  Anthropic's model found hundreds of biological discoveries and now they are paying scientists to test them. We have finally automated the brainstorming phase of science, leaving humans to do the manual labor of checking if the machine hallucinated a cure for death.
-  [Read more](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5)
+- **Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC**
+  Oracle is lining up billions from Broadcom to buy OpenAI chips while OpenAI's lenders start turning the screw. Everyone is borrowing astronomical sums to buy silicon that will be obsolete before the depreciation cycle even clears. This is not a market. It is a capital bonfire with good press.
+  [Read more](https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5)
 
-- **OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public. - 24/7 Wall St.**
-  OpenAI lost more money in three months than Anthropic has in its entire history, yet everyone treats them like the default future. Burn rates this high require a special kind of magical thinking. Or an IPO before the math catches up.
-  [Read more](https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBuWjFWdEswdUt3czM1RXVQTWVLdEhIQlJEWFpuaXhrSENZOGFfTjVWWHBiUGNLTHNjM3ZtakhOei1ydFBic0lHRUh1RkRSS1Nzb29ybFpXWHRnV09lTUxTTnBSQlkzckpXcUlCdmVSbFp3M3luWUx5Q0NYZlBYU0dKUnBDZE02NkNBYk5hTFhjZjdmY1l6ZkdWU3BfdXhiemQ5Z25UaG9BUXJ2LTBNQ1dtRl9ZRnAwQWszMEZPWFZaUXVYZjIydFZTSDhsRGlZVzVZdkpHMTFIYUgwNUJ1eXFWanFiZw?oc=5)
+- **Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters**
+  Court documents show former researchers from OpenAI and Anthropic detailing efforts to systematically lower safety standards. Ethics departments are often just speed bumps placed in the hallway of a race car track. When the valuation crosses a certain threshold, the alignment checklist becomes a suggestion.
+  [Read more](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5)
 
-- **Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information**
-  The CEOs are heading to Capitol Hill in February for another round of theater disguised as oversight. Congress wants to regulate the future while barely understanding how their own calendar apps work. We get hearings instead of policy, and they get free press.
-  [Read more](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5)
+- **Hedge fund Citadel pays its data scientists more than OpenAI - eFinancialCareers**
+  Hedge fund Citadel is paying data scientists more than OpenAI can manage. The top tier of talent is drifting toward finance because even building artificial general intelligence loses its glamour when the fund next door offers liquid cash instead of equity lottery tickets. Greed remains a reliable compass.
+  [Read more](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWS1OaFdRWV9PUU9felJaaV9yZWM2VVNNdHlzWWJVQUQ0NTVwRm8ySXFySlBnczJmMWd3UHZDZzhfRUNCbjFGZ0VKc3V4WUVDUUhzUGRiUlB6eEswSGNJRXdIU1Y2bjdtVVc2Z093WE9RQXRIdXpzWk5WcjdOZXRMc29uTmNIcF9pS3NSbDFoNmFkNVdXWG1OVUQyNU92YUFseHc?oc=5)
+
+- **Introducing GPT-Live-1.2 with full-duplex video - OpenAI**
+  OpenAI dropped a full-duplex video model while everyone else is distracted by corporate espionage and stock volatility. They keep shipping features that make the interface feel less like a tool and more like an interlocutor. We are slowly sleepwalking into a world where we prefer machines to answer our phone calls.
+  [Read more](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5)
 
 ## Archive
 
